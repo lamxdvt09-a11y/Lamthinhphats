@@ -1,0 +1,721 @@
+
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thiết kế & Thi công Trọn Gói Ninh Bình - Lâm Thịnh Phát</title>
+    <meta name="description" content="Thiết kế xây dựng Lâm Thịnh Phát - Uy tín, Thương hiệu, tạo niềm tin. Chuyên thiết kế nhà vườn, nhà phố trọn gói tại Ninh Bình với chi phí bình dân, phong cách hiện đại.">
+    <meta property="og:title" content="Lâm Thịnh Phát - Thiết kế Thi công Xây dựng Ninh Bình">
+    <meta property="og:description" content="Dịch vụ xây nhà trọn gói, thiết kế kiến trúc nhà vườn, nhà phố hiện đại tại Ninh Bình.">
+    <meta property="og:type" content="website">
+    
+    <!-- Google Fonts: Be Vietnam Pro -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1a1a1a', // Dark Gray/Black
+                        accent: '#c5a059',  // Bronze/Gold
+                        luxury: '#0f172a',  // Deep Blue/Slate
+                    },
+                    fontFamily: {
+                        sans: ['"Be Vietnam Pro"', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .glass-header {
+            background: rgba(26, 26, 26, 0.95);
+            backdrop-filter: blur(8px);
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, rgba(26, 26, 26, 0.9) 0%, rgba(15, 23, 42, 0.8) 100%);
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px -5px rgba(197, 160, 89, 0.2);
+        }
+        .active-tab {
+            background-color: #c5a059;
+            color: white;
+        }
+        @keyframes fade-in-up {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-up {
+            animation: fade-in-up 0.6s ease-out forwards;
+        }
+    </style>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-slate-50 text-slate-900 overflow-x-hidden">
+
+    <!-- Header (Sticky) -->
+    <header class="fixed top-0 left-0 right-0 z-50 glass-header text-white transition-all duration-300 border-b border-white/10">
+        <div class="container mx-auto px-4 py-3 flex items-center justify-between">
+            <div class="flex flex-col">
+                <a href="#" class="text-xl md:text-2xl font-extrabold uppercase tracking-tighter text-accent">Lâm Thịnh Phát</a>
+                <span class="text-[10px] md:text-xs font-medium tracking-[0.2em] text-white/70">THIẾT KẾ XÂY DỰNG</span>
+            </div>
+            
+            <!-- Desktop Menu -->
+            <nav class="hidden lg:flex items-center space-x-6 text-sm font-medium uppercase tracking-wide">
+                <a href="#gioi-thieu" class="hover:text-accent transition-colors">Giới thiệu</a>
+                <a href="#dich-vu" class="hover:text-accent transition-colors">Dịch vụ</a>
+                <a href="#du-an" class="hover:text-accent transition-colors">Dự án</a>
+                <a href="#bao-gia" class="hover:text-accent transition-colors">Báo giá nhanh</a>
+                <a href="#cam-nhan" class="hover:text-accent transition-colors">Cảm nhận</a>
+                <a href="#lien-he" class="hover:text-accent transition-colors">Liên hệ</a>
+            </nav>
+
+            <div class="hidden md:flex items-center space-x-3">
+                <a href="tel:0976066132" class="bg-accent hover:bg-accent/90 text-white px-4 py-2 rounded-full font-bold text-sm transition-all shadow-lg flex items-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                    </svg>
+                    0976066132
+                </a>
+                <a href="#nhan-mau-nha" class="border border-white/30 hover:bg-white/10 px-4 py-2 rounded-full text-xs font-semibold uppercase transition-all">
+                    Nhận 100 mẫu nhà
+                </a>
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <button onclick="toggleMobileMenu()" class="lg:hidden text-white p-2">
+                <svg id="menu-icon" xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Overlay -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-primary w-full border-t border-white/10 pb-6 px-4">
+            <nav class="flex flex-col space-y-4 pt-4 uppercase text-sm font-semibold tracking-wide">
+                <a href="#gioi-thieu" onclick="toggleMobileMenu()" class="py-2 border-b border-white/5">Giới thiệu</a>
+                <a href="#dich-vu" onclick="toggleMobileMenu()" class="py-2 border-b border-white/5">Dịch vụ</a>
+                <a href="#du-an" onclick="toggleMobileMenu()" class="py-2 border-b border-white/5">Dự án</a>
+                <a href="#bao-gia" onclick="toggleMobileMenu()" class="py-2 border-b border-white/5">Báo giá nhanh</a>
+                <a href="#cam-nhan" onclick="toggleMobileMenu()" class="py-2 border-b border-white/5">Cảm nhận</a>
+                <a href="#lien-he" onclick="toggleMobileMenu()" class="py-2">Liên hệ</a>
+            </nav>
+            <div class="mt-6 flex flex-col gap-3">
+                <a href="tel:0976066132" class="w-full bg-accent text-center py-3 rounded-lg font-bold">GỌI: 0976066132</a>
+                <a href="#nhan-mau-nha" onclick="toggleMobileMenu()" class="w-full border border-white/30 text-center py-3 rounded-lg text-sm">NHẬN 100 MẪU NHÀ MIỄN PHÍ</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="relative min-h-screen flex items-center pt-20 overflow-hidden bg-primary">
+        <!-- Background Decor -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://picsum.photos/seed/arch1/1920/1080" alt="Hero Background" class="w-full h-full object-cover opacity-40">
+            <div class="absolute inset-0 hero-gradient"></div>
+        </div>
+        
+        <div class="container mx-auto px-4 relative z-10 grid lg:grid-cols-2 gap-12 items-center">
+            <div class="text-white space-y-8">
+                <div class="inline-block px-4 py-1.5 bg-accent/20 border border-accent/30 rounded-full text-accent font-semibold text-sm animate-fade-up">
+                    THIẾT KẾ & THI CÔNG TRỌN GÓI NINH BÌNH
+                </div>
+                <h1 class="text-4xl md:text-6xl font-black leading-tight animate-fade-up" style="animation-delay: 0.1s">
+                    Nhà Vườn, Nhà Phố <br> Hiện Đại <span class="text-accent">• Luxury</span>
+                </h1>
+                <p class="text-lg md:text-xl text-white/80 max-w-xl animate-fade-up" style="animation-delay: 0.2s">
+                    Sang chuẩn gu – Chi phí bình dân – Minh bạch – Đúng tiến độ. Đồng hành cùng bạn kiến tạo tổ ấm mơ ước tại vùng đất Cố Đô.
+                </p>
+                
+                <div class="flex flex-wrap gap-4 animate-fade-up" style="animation-delay: 0.3s">
+                    <div class="flex items-center gap-2 bg-white/5 border border-white/10 px-4 py-2 rounded-lg">
+                        <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20"><path d="M9 2a1 1 0 000 2h2a1 1 0 100-2H9z" /><path fill-rule="evenodd" d="M4 5a2 2 0 012-2 3 3 0 003 3h2a3 3 0 003-3 2 2 0 012 2v11a2 2 0 01-2 2H6a2 2 0 01-2-2V5zm3 4a1 1 0 000 2h.01a1 1 0 100-2H7zm3 0a1 1 0 000 2h3a1 1 0 100-2h-3zm-3 4a1 1 0 100 2h.01a1 1 0 100-2H7zm3 0a1 1 0 100 2h3a1 1 0 100-2h-3z" clip-rule="evenodd" /></svg>
+                        <span class="text-sm font-medium">Thiết kế tối ưu</span>
+                    </div>
+                    <div class="flex items-center gap-2 bg-white/5 border border-white/10 px-4 py-2 rounded-lg">
+                        <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20"><path d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3zM6 8a2 2 0 11-4 0 2 2 0 014 0zM16 18v-3a5.972 5.972 0 00-.75-2.906A3.005 3.005 0 0119 15v3h-3zM4.75 12.094A5.973 5.973 0 004 15v3H1v-3a3 3 0 013.75-2.906z" /></svg>
+                        <span class="text-sm font-medium">Thi công chuẩn kỹ thuật</span>
+                    </div>
+                    <div class="flex items-center gap-2 bg-white/5 border border-white/10 px-4 py-2 rounded-lg">
+                        <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M4 4a2 2 0 00-2 2v4a2 2 0 002 2V6h10a2 2 0 00-2-2H4zm2 6a2 2 0 012-2h8a2 2 0 012 2v4a2 2 0 01-2 2H8a2 2 0 01-2-2v-4zm6 4a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd" /></svg>
+                        <span class="text-sm font-medium">Báo giá rõ ràng</span>
+                    </div>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-4 pt-4 animate-fade-up" style="animation-delay: 0.4s">
+                    <a href="#bao-gia" class="bg-accent hover:bg-accent/90 text-white text-center px-8 py-4 rounded-xl font-bold shadow-xl transition-all scale-100 hover:scale-105">
+                        BÁO GIÁ NHANH
+                    </a>
+                    <a href="#nhan-mau-nha" class="bg-white/10 hover:bg-white/20 border border-white/20 text-white text-center px-8 py-4 rounded-xl font-bold backdrop-blur-sm transition-all">
+                        NHẬN 100 MẪU NHÀ ĐẸP
+                    </a>
+                </div>
+            </div>
+            
+            <div class="relative hidden lg:block animate-fade-up" style="animation-delay: 0.5s">
+                <div class="relative z-10 rounded-2xl overflow-hidden shadow-2xl border-4 border-white/5 transform rotate-2">
+                    <img src="https://picsum.photos/seed/home-modern/800/600" alt="Modern House" class="w-full object-cover">
+                </div>
+                <div class="absolute -bottom-8 -left-8 bg-accent p-6 rounded-2xl shadow-xl z-20">
+                    <p class="text-white font-bold text-3xl">10+</p>
+                    <p class="text-white/80 text-xs font-semibold uppercase tracking-widest">Năm Kinh Nghiệm</p>
+                </div>
+                <div class="absolute top-1/2 -right-12 w-48 h-48 bg-accent/20 rounded-full blur-3xl -z-10"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="gioi-thieu" class="py-24 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-accent font-bold uppercase tracking-widest text-sm mb-4">Giới Thiệu</h2>
+                <h3 class="text-3xl md:text-4xl font-black text-primary mb-6 italic">“Uy tín – Thương hiệu – tạo niềm tin”</h3>
+                <p class="text-slate-600 leading-relaxed">
+                    Thiết kế xây dựng <strong>Lâm Thịnh Phát</strong> tự hào là đơn vị hàng đầu tại Ninh Bình và các khu vực lân cận, chuyên tâm mang đến giải pháp kiến trúc hiện đại, sang trọng nhưng với mức giá phù hợp với mọi gia đình Việt. Chúng tôi không chỉ xây nhà, chúng tôi xây dựng tổ ấm vững bền.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-slate-50 p-8 rounded-3xl text-center border border-slate-100 card-hover transition-all">
+                    <div class="text-accent text-4xl font-black mb-2">500+</div>
+                    <p class="text-slate-500 font-bold text-sm uppercase">Dự án hoàn thành</p>
+                </div>
+                <div class="bg-slate-50 p-8 rounded-3xl text-center border border-slate-100 card-hover transition-all">
+                    <div class="text-accent text-4xl font-black mb-2">12+</div>
+                    <p class="text-slate-500 font-bold text-sm uppercase">Kinh nghiệm (Năm)</p>
+                </div>
+                <div class="bg-slate-50 p-8 rounded-3xl text-center border border-slate-100 card-hover transition-all">
+                    <div class="text-accent text-4xl font-black mb-2">50+</div>
+                    <p class="text-slate-500 font-bold text-sm uppercase">Kiến trúc sư & Kỹ sư</p>
+                </div>
+                <div class="bg-slate-50 p-8 rounded-3xl text-center border border-slate-100 card-hover transition-all">
+                    <div class="text-accent text-4xl font-black mb-2">100%</div>
+                    <p class="text-slate-500 font-bold text-sm uppercase">Bảo hành dài hạn</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="dich-vu" class="py-24 bg-slate-50">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+                <div>
+                    <h2 class="text-accent font-bold uppercase tracking-widest text-sm mb-4">Dịch Vụ Của Chúng Tôi</h2>
+                    <h3 class="text-3xl md:text-4xl font-black text-primary">Giải pháp xây dựng <br> Toàn diện & Tiết kiệm</h3>
+                </div>
+                <p class="text-slate-500 max-w-md">
+                    Chúng tôi cung cấp đa dạng các gói dịch vụ từ thiết kế ý tưởng đến thi công hoàn thiện chìa khóa trao tay.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-white p-10 rounded-[40px] shadow-sm border border-slate-100 card-hover transition-all group">
+                    <div class="w-16 h-16 bg-accent/10 rounded-2xl flex items-center justify-center text-accent mb-8 group-hover:bg-accent group-hover:text-white transition-colors">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" /></svg>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">Thiết kế nhà vườn</h4>
+                    <p class="text-slate-500 text-sm leading-relaxed">Tận hưởng không gian sống xanh mát, hòa hợp thiên nhiên với các mẫu nhà vườn hiện đại, tối ưu diện tích.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="bg-white p-10 rounded-[40px] shadow-sm border border-slate-100 card-hover transition-all group">
+                    <div class="w-16 h-16 bg-accent/10 rounded-2xl flex items-center justify-center text-accent mb-8 group-hover:bg-accent group-hover:text-white transition-colors">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" /></svg>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">Thiết kế nhà phố</h4>
+                    <p class="text-slate-500 text-sm leading-relaxed">Giải pháp nhà phố tinh tế, đón sáng và gió tự nhiên, mang đậm dấu ấn cá nhân của gia chủ.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="bg-white p-10 rounded-[40px] shadow-sm border border-slate-100 card-hover transition-all group">
+                    <div class="w-16 h-16 bg-accent/10 rounded-2xl flex items-center justify-center text-accent mb-8 group-hover:bg-accent group-hover:text-white transition-colors">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">Thi công phần thô</h4>
+                    <p class="text-slate-500 text-sm leading-relaxed">Cam kết vật liệu chuẩn, kết cấu vững chãi, quy trình thi công chuyên nghiệp và sạch sẽ.</p>
+                </div>
+                <!-- Card 4 -->
+                <div class="bg-white p-10 rounded-[40px] shadow-sm border border-slate-100 card-hover transition-all group">
+                    <div class="w-16 h-16 bg-accent/10 rounded-2xl flex items-center justify-center text-accent mb-8 group-hover:bg-accent group-hover:text-white transition-colors">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" /></svg>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">Thi công trọn gói</h4>
+                    <p class="text-slate-500 text-sm leading-relaxed">Chìa khóa trao tay - Gia chủ an nhàn. Chúng tôi quản lý từ A-Z chất lượng và tiến độ.</p>
+                </div>
+                <!-- Card 5 -->
+                <div class="bg-white p-10 rounded-[40px] shadow-sm border border-slate-100 card-hover transition-all group">
+                    <div class="w-16 h-16 bg-accent/10 rounded-2xl flex items-center justify-center text-accent mb-8 group-hover:bg-accent group-hover:text-white transition-colors">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" /></svg>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">Xin phép & Hoàn công</h4>
+                    <p class="text-slate-500 text-sm leading-relaxed">Hỗ trợ pháp lý nhanh chóng, minh bạch. Đảm bảo mọi thủ tục xây dựng đúng quy định.</p>
+                </div>
+                <!-- Card 6 -->
+                <div class="bg-white p-10 rounded-[40px] shadow-sm border border-slate-100 card-hover transition-all group">
+                    <div class="w-16 h-16 bg-accent/10 rounded-2xl flex items-center justify-center text-accent mb-8 group-hover:bg-accent group-hover:text-white transition-colors">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" /></svg>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">Nội thất cơ bản</h4>
+                    <p class="text-slate-500 text-sm leading-relaxed">Tối ưu công năng bên trong với các gói nội thất hiện đại, bền đẹp và giá cực kỳ cạnh tranh.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="du-an" class="py-24 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-accent font-bold uppercase tracking-widest text-sm mb-4">Dự Án Tiêu Biểu</h2>
+                <h3 class="text-3xl md:text-4xl font-black text-primary mb-8">Kiến Tạo Không Gian Sống</h3>
+                
+                <!-- Filter Tabs -->
+                <div class="flex flex-wrap justify-center gap-4">
+                    <button onclick="filterProjects('all')" class="project-tab px-8 py-2 rounded-full border border-slate-200 font-bold active-tab transition-all">Tất cả</button>
+                    <button onclick="filterProjects('garden')" class="project-tab px-8 py-2 rounded-full border border-slate-200 font-bold hover:border-accent transition-all">Nhà vườn</button>
+                    <button onclick="filterProjects('town')" class="project-tab px-8 py-2 rounded-full border border-slate-200 font-bold hover:border-accent transition-all">Nhà phố</button>
+                </div>
+            </div>
+
+            <div id="project-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="project-item garden overflow-hidden rounded-3xl group shadow-lg border border-slate-100">
+                    <div class="relative h-72 overflow-hidden">
+                        <!-- Cập nhật ảnh dự án theo yêu cầu -->
+                        <img src="https://i.postimg.cc/VvPq8hBv/image.jpg" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" alt="Biệt thự Vườn Cố Đô">
+                        <div class="absolute top-4 left-4 bg-accent text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-widest">Luxury</div>
+                    </div>
+                    <div class="p-6">
+                        <h5 class="text-xl font-bold mb-1">Biệt thự Vườn Cố Đô</h5>
+                        <p class="text-slate-500 text-sm mb-4">Nhà vườn • Ninh Bình</p>
+                        <a href="#" class="inline-flex items-center text-accent font-bold text-sm hover:gap-2 transition-all">XEM CHI TIẾT <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M17 8l4 4m0 0l-4 4m4-4H3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-item town overflow-hidden rounded-3xl group shadow-lg border border-slate-100">
+                    <div class="relative h-72 overflow-hidden">
+                        <img src="https://picsum.photos/seed/p2/600/500" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" alt="Project">
+                        <div class="absolute top-4 left-4 bg-primary text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-widest">Hiện Đại</div>
+                    </div>
+                    <div class="p-6">
+                        <h5 class="text-xl font-bold mb-1">Phố Xinh Tam Điệp</h5>
+                        <p class="text-slate-500 text-sm mb-4">Nhà phố • Ninh Bình</p>
+                        <a href="#" class="inline-flex items-center text-accent font-bold text-sm hover:gap-2 transition-all">XEM CHI TIẾT <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M17 8l4 4m0 0l-4 4m4-4H3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="project-item garden overflow-hidden rounded-3xl group shadow-lg border border-slate-100">
+                    <div class="relative h-72 overflow-hidden">
+                        <img src="https://picsum.photos/seed/p3/600/500" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" alt="Project">
+                    </div>
+                    <div class="p-6">
+                        <h5 class="text-xl font-bold mb-1">Vườn Lan Riverside</h5>
+                        <p class="text-slate-500 text-sm mb-4">Nhà vườn • Ninh Bình</p>
+                        <a href="#" class="inline-flex items-center text-accent font-bold text-sm hover:gap-2 transition-all">XEM CHI TIẾT <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M17 8l4 4m0 0l-4 4m4-4H3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                    </div>
+                </div>
+                <!-- Project 4 -->
+                <div class="project-item town overflow-hidden rounded-3xl group shadow-lg border border-slate-100">
+                    <div class="relative h-72 overflow-hidden">
+                        <img src="https://picsum.photos/seed/p4/600/500" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" alt="Project">
+                    </div>
+                    <div class="p-6">
+                        <h5 class="text-xl font-bold mb-1">Townhouse Kim Sơn</h5>
+                        <p class="text-slate-500 text-sm mb-4">Nhà phố • Ninh Bình</p>
+                        <a href="#" class="inline-flex items-center text-accent font-bold text-sm hover:gap-2 transition-all">XEM CHI TIẾT <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M17 8l4 4m0 0l-4 4m4-4H3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                    </div>
+                </div>
+                <!-- Project 5 -->
+                <div class="project-item garden overflow-hidden rounded-3xl group shadow-lg border border-slate-100">
+                    <div class="relative h-72 overflow-hidden">
+                        <img src="https://picsum.photos/seed/p5/600/500" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" alt="Project">
+                    </div>
+                    <div class="p-6">
+                        <h5 class="text-xl font-bold mb-1">Zen House Hoa Lư</h5>
+                        <p class="text-slate-500 text-sm mb-4">Nhà vườn • Ninh Bình</p>
+                        <a href="#" class="inline-flex items-center text-accent font-bold text-sm hover:gap-2 transition-all">XEM CHI TIẾT <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M17 8l4 4m0 0l-4 4m4-4H3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                    </div>
+                </div>
+                <!-- Project 6 -->
+                <div class="project-item town overflow-hidden rounded-3xl group shadow-lg border border-slate-100">
+                    <div class="relative h-72 overflow-hidden">
+                        <img src="https://picsum.photos/seed/p6/600/500" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" alt="Project">
+                    </div>
+                    <div class="p-6">
+                        <h5 class="text-xl font-bold mb-1">Modern Loft City</h5>
+                        <p class="text-slate-500 text-sm mb-4">Nhà phố • Ninh Bình</p>
+                        <a href="#" class="inline-flex items-center text-accent font-bold text-sm hover:gap-2 transition-all">XEM CHI TIẾT <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M17 8l4 4m0 0l-4 4m4-4H3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Quick Quote Section -->
+    <section id="bao-gia" class="py-24 bg-slate-900 text-white">
+        <div class="container mx-auto px-4 max-w-5xl">
+            <div class="grid lg:grid-cols-5 gap-12 items-center">
+                <div class="lg:col-span-2 space-y-6">
+                    <h2 class="text-accent font-bold uppercase tracking-widest text-sm mb-4">Dự Toán Chi Phí</h2>
+                    <h3 class="text-3xl md:text-5xl font-black">Báo giá nhanh trong 30 giây</h3>
+                    <p class="text-slate-400">Điền thông tin cơ bản về ngôi nhà mơ ước của bạn, chúng tôi sẽ gửi bảng báo giá tham khảo chi tiết ngay lập tức.</p>
+                    <div class="pt-4 flex items-center gap-4">
+                        <div class="w-12 h-12 bg-accent rounded-full flex items-center justify-center text-2xl">💡</div>
+                        <p class="text-sm font-medium italic text-slate-300">"Tiết kiệm đến 15% khi ký hợp đồng thi công trọn gói trong tháng này!"</p>
+                    </div>
+                </div>
+                
+                <div class="lg:col-span-3">
+                    <form id="quote-form" onsubmit="handleSubmitQuote(event)" class="bg-white p-8 md:p-10 rounded-[40px] shadow-2xl space-y-4 text-slate-800">
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div class="space-y-2">
+                                <label class="text-xs font-bold uppercase text-slate-400">Họ và tên *</label>
+                                <input required type="text" placeholder="Nguyễn Văn A" class="w-full bg-slate-50 border border-slate-100 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-accent/50 transition-all">
+                            </div>
+                            <div class="space-y-2">
+                                <label class="text-xs font-bold uppercase text-slate-400">Số điện thoại *</label>
+                                <input required type="tel" placeholder="09xx xxx xxx" class="w-full bg-slate-50 border border-slate-100 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-accent/50 transition-all">
+                            </div>
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-xs font-bold uppercase text-slate-400">Khu vực xây dựng (Huyện/Thành phố)</label>
+                            <input type="text" placeholder="TP Ninh Bình, Hoa Lư, Tam Điệp..." class="w-full bg-slate-50 border border-slate-100 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-accent/50 transition-all">
+                        </div>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div class="space-y-2">
+                                <label class="text-xs font-bold uppercase text-slate-400">Loại nhà</label>
+                                <select class="w-full bg-slate-50 border border-slate-100 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-accent/50 transition-all">
+                                    <option>Nhà vườn</option>
+                                    <option>Nhà phố</option>
+                                    <option>Biệt thự</option>
+                                    <option>Công trình khác</option>
+                                </select>
+                            </div>
+                            <div class="space-y-2">
+                                <label class="text-xs font-bold uppercase text-slate-400">Diện tích (m2)</label>
+                                <input type="number" placeholder="Ví dụ: 100" class="w-full bg-slate-50 border border-slate-100 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-accent/50 transition-all">
+                            </div>
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-xs font-bold uppercase text-slate-400">Ngân sách dự kiến</label>
+                            <select class="w-full bg-slate-50 border border-slate-100 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-accent/50 transition-all">
+                                <option>Dưới 800 triệu</option>
+                                <option>800 triệu - 1.5 tỷ</option>
+                                <option>1.5 tỷ - 3 tỷ</option>
+                                <option>Trên 3 tỷ</option>
+                            </select>
+                        </div>
+                        <div class="space-y-2 pb-2">
+                            <label class="text-xs font-bold uppercase text-slate-400">Ghi chú thêm</label>
+                            <textarea placeholder="Bạn có yêu cầu đặc biệt gì không?" class="w-full bg-slate-50 border border-slate-100 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-accent/50 transition-all h-24"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-accent hover:bg-accent/90 text-white font-bold py-4 rounded-xl shadow-lg transition-all transform active:scale-95 uppercase">NHẬN BÁO GIÁ NGAY</button>
+                        <p id="quote-success" class="hidden text-green-600 text-center font-bold text-sm mt-4">✓ Thông tin đã được gửi! Chúng tôi sẽ liên hệ tư vấn ngay.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="cam-nhan" class="py-24 bg-white overflow-hidden">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-accent font-bold uppercase tracking-widest text-sm mb-4">Cảm Nhận Khách Hàng</h2>
+                <h3 class="text-3xl md:text-4xl font-black text-primary mb-4">Hơn 500+ Khách Hàng Hài Lòng</h3>
+            </div>
+            
+            <div class="flex overflow-x-auto pb-8 gap-6 no-scrollbar snap-x">
+                <!-- Testimonial 1 -->
+                <div class="min-w-[300px] md:min-w-[400px] bg-slate-50 p-8 rounded-3xl snap-center border border-slate-100">
+                    <div class="flex text-yellow-400 mb-4">★★★★★</div>
+                    <p class="text-slate-600 mb-6 italic">"Đội ngũ Lâm Thịnh Phát làm việc rất chuyên nghiệp. Nhà vườn của tôi hoàn thiện đẹp hơn cả bản vẽ 3D ban đầu. Chi phí rất rõ ràng, không phát sinh."</p>
+                    <div class="flex items-center gap-4">
+                        <img src="https://picsum.photos/seed/u1/60/60" class="w-12 h-12 rounded-full border-2 border-accent" alt="User">
+                        <div>
+                            <p class="font-bold text-slate-900">Anh Hoàng Văn Minh</p>
+                            <p class="text-xs text-slate-500">Gia chủ Biệt thự Vườn, Ninh Bình</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testimonial 2 -->
+                <div class="min-w-[300px] md:min-w-[400px] bg-slate-50 p-8 rounded-3xl snap-center border border-slate-100">
+                    <div class="flex text-yellow-400 mb-4">★★★★★</div>
+                    <p class="text-slate-600 mb-6 italic">"Tôi ở xa nhưng vẫn rất yên tâm khi giao chìa khóa trao tay. Cảm ơn các bạn đã nhiệt tình hỗ trợ xin giấy phép nhanh chóng."</p>
+                    <div class="flex items-center gap-4">
+                        <img src="https://picsum.photos/seed/u2/60/60" class="w-12 h-12 rounded-full border-2 border-accent" alt="User">
+                        <div>
+                            <p class="font-bold text-slate-900">Chị Lê Thị Thanh</p>
+                            <p class="text-xs text-slate-500">Gia chủ Nhà phố, Tam Điệp</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testimonial 3 -->
+                <div class="min-w-[300px] md:min-w-[400px] bg-slate-50 p-8 rounded-3xl snap-center border border-slate-100">
+                    <div class="flex text-yellow-400 mb-4">★★★★★</div>
+                    <p class="text-slate-600 mb-6 italic">"Phong cách thiết kế rất hiện đại, Luxury nhưng giá cả thì cực kỳ 'bình dân'. Rất phù hợp với những gia đình trẻ như chúng tôi."</p>
+                    <div class="flex items-center gap-4">
+                        <img src="https://picsum.photos/seed/u3/60/60" class="w-12 h-12 rounded-full border-2 border-accent" alt="User">
+                        <div>
+                            <p class="font-bold text-slate-900">Anh Nguyễn Tuấn Anh</p>
+                            <p class="text-xs text-slate-500">TP Ninh Bình</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testimonial 4 -->
+                <div class="min-w-[300px] md:min-w-[400px] bg-slate-50 p-8 rounded-3xl snap-center border border-slate-100">
+                    <div class="flex text-yellow-400 mb-4">★★★★★</div>
+                    <p class="text-slate-600 mb-6 italic">"Xây nhà là việc lớn, cảm ơn Lâm Thịnh Phát đã giúp gia đình tôi an tâm trong suốt 6 tháng thi công. Nhà vững chãi và cực kỳ mát mẻ."</p>
+                    <div class="flex items-center gap-4">
+                        <img src="https://picsum.photos/seed/u4/60/60" class="w-12 h-12 rounded-full border-2 border-accent" alt="User">
+                        <div>
+                            <p class="font-bold text-slate-900">Bác Phạm Hùng</p>
+                            <p class="text-xs text-slate-500">Cán bộ hưu trí, Hoa Lư</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testimonial 5 -->
+                <div class="min-w-[300px] md:min-w-[400px] bg-slate-50 p-8 rounded-3xl snap-center border border-slate-100">
+                    <div class="flex text-yellow-400 mb-4">★★★★★</div>
+                    <p class="text-slate-600 mb-6 italic">"Vật liệu đúng cam kết, kỹ sư giám sát chặt chẽ. Tôi rất thích cách các bạn bố trí không gian xanh trong ngôi nhà phố của tôi."</p>
+                    <div class="flex items-center gap-4">
+                        <img src="https://picsum.photos/seed/u5/60/60" class="w-12 h-12 rounded-full border-2 border-accent" alt="User">
+                        <div>
+                            <p class="font-bold text-slate-900">Anh Trần Đức Thắng</p>
+                            <p class="text-xs text-slate-500">Kinh doanh tự do</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lead Magnet Section -->
+    <section id="nhan-mau-nha" class="py-24 bg-accent relative overflow-hidden">
+        <!-- Decor -->
+        <div class="absolute -top-12 -right-12 w-64 h-64 bg-white/10 rounded-full blur-3xl"></div>
+        <div class="absolute -bottom-12 -left-12 w-64 h-64 bg-black/10 rounded-full blur-3xl"></div>
+
+        <div class="container mx-auto px-4 max-w-4xl relative z-10 text-center text-white">
+            <h3 class="text-3xl md:text-5xl font-black mb-6">Tặng Miễn Phí Bộ "100 Mẫu Nhà Đẹp 2024"</h3>
+            <p class="text-white/80 mb-10 text-lg">Đừng bỏ lỡ những ý tưởng thiết kế tuyệt vời nhất cho ngôi nhà của bạn. <br class="hidden md:block"> Chỉ cần để lại thông tin, chúng tôi sẽ gửi qua Zalo ngay!</p>
+            
+            <form onsubmit="handleSubmitLead(event)" class="bg-white/10 backdrop-blur-md p-8 rounded-[40px] border border-white/20 grid md:grid-cols-2 gap-4">
+                <input required type="text" placeholder="Họ và tên của bạn" class="bg-white/90 text-slate-900 rounded-xl px-6 py-4 focus:outline-none placeholder:text-slate-400">
+                <input required type="tel" placeholder="Số điện thoại Zalo" class="bg-white/90 text-slate-900 rounded-xl px-6 py-4 focus:outline-none placeholder:text-slate-400">
+                <div class="md:col-span-2">
+                    <select class="w-full bg-white/90 text-slate-900 rounded-xl px-6 py-4 focus:outline-none mb-4">
+                        <option>Loại nhà bạn quan tâm: Nhà vườn</option>
+                        <option>Loại nhà bạn quan tâm: Nhà phố</option>
+                        <option>Loại nhà bạn quan tâm: Biệt thự</option>
+                    </select>
+                </div>
+                <div class="md:col-span-2 flex items-center justify-center gap-2 mb-4 text-xs font-medium">
+                    <input type="checkbox" checked class="accent-slate-900">
+                    <label>Tôi đồng ý nhận tư vấn miễn phí từ Lâm Thịnh Phát</label>
+                </div>
+                <button type="submit" class="md:col-span-2 bg-slate-900 hover:bg-slate-800 text-white font-black py-5 rounded-xl text-lg shadow-xl transition-all active:scale-95">NHẬN 100 MẪU NHÀ MIỄN PHÍ</button>
+            </form>
+            <div id="lead-success" class="hidden mt-6 p-4 bg-white/20 rounded-xl border border-white/30 animate-pulse">
+                Cảm ơn! Chúng tôi sẽ gửi mẫu nhà và liên hệ trong thời gian sớm nhất qua số điện thoại của bạn.
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="lien-he" class="bg-primary text-white pt-20 pb-10">
+        <div class="container mx-auto px-4">
+            <div class="grid lg:grid-cols-4 gap-12 mb-16">
+                <!-- Col 1 -->
+                <div class="space-y-6">
+                    <div class="flex flex-col">
+                        <span class="text-2xl font-black text-accent uppercase tracking-tighter">Lâm Thịnh Phát</span>
+                        <span class="text-xs font-medium tracking-[0.2em] text-white/50 uppercase">Thiết kế & Xây dựng</span>
+                    </div>
+                    <p class="text-sm text-white/60 leading-relaxed italic">“Uy tín, Thương hiệu, tạo niềm tin” - Đơn vị thiết kế & thi công xây dựng trọn gói hàng đầu Ninh Bình.</p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center hover:bg-accent hover:text-white transition-all">FB</a>
+                        <a href="#" class="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center hover:bg-accent hover:text-white transition-all">ZL</a>
+                        <a href="#" class="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center hover:bg-accent hover:text-white transition-all">YT</a>
+                    </div>
+                </div>
+
+                <!-- Col 2 -->
+                <div class="space-y-6">
+                    <h4 class="text-lg font-bold">Menu Nhanh</h4>
+                    <ul class="space-y-3 text-sm text-white/60 font-medium">
+                        <li><a href="#gioi-thieu" class="hover:text-accent transition-colors">Về chúng tôi</a></li>
+                        <li><a href="#dich-vu" class="hover:text-accent transition-colors">Dịch vụ xây dựng</a></li>
+                        <li><a href="#du-an" class="hover:text-accent transition-colors">Dự án hoàn thiện</a></li>
+                        <li><a href="#bao-gia" class="hover:text-accent transition-colors">Báo giá online</a></li>
+                        <li><a href="#nhan-mau-nha" class="hover:text-accent transition-colors">Mẫu nhà đẹp</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3 -->
+                <div class="space-y-6">
+                    <h4 class="text-lg font-bold">Liên Hệ</h4>
+                    <ul class="space-y-4 text-sm text-white/60">
+                        <li class="flex items-start gap-3">
+                            <span class="text-accent mt-1">📍</span>
+                            <span>Địa chỉ: TP Ninh Bình, Tỉnh Ninh Bình (Khu vực Cần Thơ, Ninh Bình & Lân cận)</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="text-accent">📞</span>
+                            <a href="tel:0976066132" class="hover:text-accent">Hotline: 0976066132</a>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="text-accent">📧</span>
+                            <span>Email: contact@lamthinhphat.com</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="text-accent">⏰</span>
+                            <span>Giờ làm việc: 07:30 - 18:00 (Hàng ngày)</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Col 4 (Map) -->
+                <div class="space-y-4">
+                    <h4 class="text-lg font-bold">Bản Đồ</h4>
+                    <div class="w-full h-48 rounded-2xl overflow-hidden bg-white/10 relative grayscale hover:grayscale-0 transition-all border border-white/5 shadow-inner">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1058.7387515631747!2d105.7908247417719!3d21.021945563623877!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3135abfa2eda009b%3A0xf920ecd9375b264d!2zQ8OUTkcgVFkgQ-G7lCBQSOG6pk4gQklNIFNQRUVEIFNPTFVUSU9O!5e0!3m2!1svi!2s!4v1766498478812!5m2!1svi!2s" 
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-white/40 gap-4">
+                <p>&copy; <span id="current-year"></span> Thiết kế xây dựng Lâm Thịnh Phát. All Rights Reserved.</p>
+                <div class="flex gap-4">
+                    <a href="#" class="hover:text-accent transition-colors">Chính sách bảo mật</a>
+                    <a href="#" class="hover:text-accent transition-colors">Điều khoản dịch vụ</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Mobile Buttons -->
+    <div class="fixed bottom-6 right-6 flex flex-col gap-3 z-50 md:hidden">
+        <a href="https://zalo.me/0976066132" class="w-14 h-14 bg-blue-500 text-white rounded-full flex items-center justify-center shadow-2xl animate-bounce">
+            <span class="font-bold text-xs">Zalo</span>
+        </a>
+        <a href="tel:0976066132" class="w-14 h-14 bg-accent text-white rounded-full flex items-center justify-center shadow-2xl">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+        </a>
+    </div>
+
+    <!-- Scripting -->
+    <script>
+        // Update Year
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Toggle Mobile Menu
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const icon = document.getElementById('menu-icon');
+            if (menu.classList.contains('hidden')) {
+                menu.classList.remove('hidden');
+                icon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />';
+            } else {
+                menu.classList.add('hidden');
+                icon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />';
+            }
+        }
+
+        // Project Filtering
+        function filterProjects(category) {
+            const items = document.querySelectorAll('.project-item');
+            const tabs = document.querySelectorAll('.project-tab');
+            
+            // Update Tab UI
+            tabs.forEach(tab => {
+                tab.classList.remove('active-tab');
+            });
+            event.target.classList.add('active-tab');
+
+            // Filter Items
+            items.forEach(item => {
+                item.style.opacity = '0';
+                item.style.transform = 'scale(0.9)';
+                setTimeout(() => {
+                    if (category === 'all' || item.classList.contains(category)) {
+                        item.style.display = 'block';
+                        setTimeout(() => {
+                            item.style.opacity = '1';
+                            item.style.transform = 'scale(1)';
+                        }, 50);
+                    } else {
+                        item.style.display = 'none';
+                    }
+                }, 300);
+            });
+        }
+
+        // Form Submission Logic
+        function handleSubmitQuote(e) {
+            e.preventDefault();
+            const success = document.getElementById('quote-success');
+            const btn = e.target.querySelector('button');
+            btn.innerHTML = 'ĐANG XỬ LÝ...';
+            btn.disabled = true;
+
+            setTimeout(() => {
+                btn.innerHTML = 'GỬI THÀNH CÔNG!';
+                success.classList.remove('hidden');
+                e.target.reset();
+                setTimeout(() => {
+                    btn.innerHTML = 'NHẬN BÁO GIÁ NGAY';
+                    btn.disabled = false;
+                    success.classList.add('hidden');
+                }, 5000);
+            }, 1500);
+        }
+
+        function handleSubmitLead(e) {
+            e.preventDefault();
+            const success = document.getElementById('lead-success');
+            const btn = e.target.querySelector('button');
+            btn.innerHTML = 'ĐANG GỬI TÀI LIỆU...';
+            btn.disabled = true;
+
+            setTimeout(() => {
+                btn.innerHTML = 'THÀNH CÔNG!';
+                success.classList.remove('hidden');
+                e.target.reset();
+                setTimeout(() => {
+                    btn.innerHTML = 'NHẬN 100 MẪU NHÀ MIỄN PHÍ';
+                    btn.disabled = false;
+                    success.classList.add('hidden');
+                }, 5000);
+            }, 2000);
+        }
+
+        // Scroll Reveal effect (simple)
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('py-2', 'shadow-2xl');
+                header.classList.remove('py-3');
+            } else {
+                header.classList.remove('py-2', 'shadow-2xl');
+                header.classList.add('py-3');
+            }
+        });
+    </script>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
